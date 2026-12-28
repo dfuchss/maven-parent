@@ -1,14 +1,7 @@
 {
-    "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-    "extends": [
-        "config:recommended"
-    ],
-    "packageRules": [
-    {
-      "description": "Automerge non-major updates",
-      "matchUpdateTypes": ["minor", "patch"],
-      "automerge": true
-    },
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["local>dfuchss/actions:renovate-preset"],
+  "packageRules": [
     {
       "description": "flatten-maven-plugin 1.8.0 fails with an NPE in CiModelInterpolator (resolveCiFriendliesOnly), which breaks the deploy",
       "matchPackageNames": ["org.codehaus.mojo:flatten-maven-plugin"],
